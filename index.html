@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Karminel · Software studio from Sofia</title>
+  <meta name="description" content="Karminel is a small software studio from Sofia, Bulgaria, run by Nikolay Kazmin. Makers of Dojoto, attendance and fees tracking for martial arts clubs.">
+  <meta name="theme-color" content="#0b0b0f">
+  <link rel="canonical" href="https://karminel.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Karminel · Software studio from Sofia">
+  <meta property="og:description" content="Makers of Dojoto, attendance and fees tracking for martial arts clubs.">
+  <meta property="og:url" content="https://karminel.com/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Karminel",
+    "url": "https://karminel.com/",
+    "founder": {
+      "@type": "Person",
+      "name": "Nikolay Kazmin",
+      "sameAs": ["https://www.linkedin.com/in/nkazmin/"]
+    },
+    "address": { "@type": "PostalAddress", "addressLocality": "Sofia", "addressCountry": "BG" },
+    "makesOffer": {
+      "@type": "Offer",
+      "itemOffered": { "@type": "SoftwareApplication", "name": "Dojoto", "url": "https://dojoto.net", "applicationCategory": "BusinessApplication" }
+    }
+  }
+  </script>
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="logo" aria-label="Karminel home">
+        <img src="logo/karminel-logo-dark-bg.svg" alt="Karminel" width="111" height="30">
+      </a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="#dojoto">Dojoto</a>
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#contact" class="btn btn-small">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero container">
+      <p class="eyebrow reveal">Software studio · Sofia, Bulgaria</p>
+      <h1 class="reveal">Small software,<br><span class="grad">built to be used.</span></h1>
+      <p class="lead reveal">
+        Karminel builds focused web products that do one job well. Our flagship is
+        <a href="https://dojoto.net" class="inline-link">Dojoto</a>, the simplest way for
+        senseis to track attendance and fees at their martial arts club.
+      </p>
+      <div class="hero-cta reveal">
+        <a href="https://dojoto.net" class="btn btn-primary">Visit dojoto.net <span aria-hidden="true">→</span></a>
+        <a href="#about" class="btn btn-ghost">Who's behind it</a>
+      </div>
+    </section>
+
+    <!-- DOJOTO -->
+    <section id="dojoto" class="section container">
+      <div class="product-card reveal">
+        <div class="product-copy">
+          <p class="eyebrow">Featured product</p>
+          <h2>Dojoto <span class="jp" lang="ja">押忍</span></h2>
+          <p class="product-tag">Who came. Who paid. That's it.</p>
+          <p>
+            Dojoto replaces the notebook by the door and the spreadsheet at home.
+            Senseis mark attendance with one tap per student, record payments in cash or by bank
+            transfer, and see at a glance who still owes for the month. Students and parents don't
+            need to install anything.
+          </p>
+          <ul class="features">
+            <li><strong>One-tap attendance</strong> with unpaid students flagged right away</li>
+            <li><strong>Fees and discounts</strong> per group or per student, plus advance payments and skipped months</li>
+            <li><strong>Import in seconds</strong> from a spreadsheet or a photo of your paper list</li>
+            <li><strong>Shared by your team.</strong> Every sensei sees the same live list</li>
+            <li><strong>Your data stays yours</strong>, on EU servers and exportable any time</li>
+          </ul>
+          <div class="product-meta">
+            <div><span class="meta-big">3 months</span><span class="meta-small">free to start</span></div>
+            <div><span class="meta-big">€5</span><span class="meta-small">per month, whole club</span></div>
+            <div><span class="meta-big">6</span><span class="meta-small">languages</span></div>
+          </div>
+          <a href="https://dojoto.net" class="btn btn-primary">Try Dojoto <span aria-hidden="true">→</span></a>
+        </div>
+
+        <!-- Ported from Dojoto's homepage attendance demo (app/views/pages/_attendance_demo.html.erb). Demo data, AI-generated faces. -->
+        <div class="product-visual">
+          <div class="dj-demo" id="demo-attendance">
+            <div class="dj-head">
+              <div>
+                <p class="dj-eyebrow">Tonight</p>
+                <p class="dj-session">Mon 18:00 · Adults</p>
+              </div>
+              <p class="dj-counter"><span data-count>6</span><span class="dj-total">/9</span></p>
+            </div>
+            <ul class="dj-grid" role="list">
+              <li><button type="button" class="tile" aria-pressed="true" aria-label="Aisha R."><span class="face"><img src="img/demo/student-1.webp" alt="" width="240" height="240"><span class="mark" aria-hidden="true"></span></span><span class="name">Aisha R.</span></button></li>
+              <li><button type="button" class="tile" aria-pressed="true" aria-label="Ali M."><span class="face"><img src="img/demo/student-6.webp" alt="" width="240" height="240"><span class="mark" aria-hidden="true"></span></span><span class="name">Ali M.</span></button></li>
+              <li><button type="button" class="tile" aria-pressed="false" aria-label="Chozen T."><span class="face"><img src="img/demo/student-4.webp" alt="" width="240" height="240"><span class="mark" aria-hidden="true"></span></span><span class="name">Chozen T.</span></button></li>
+              <li><button type="button" class="tile" aria-pressed="false" aria-label="Demetri A."><span class="face"><img src="img/demo/student-9.webp" alt="" width="240" height="240" loading="lazy"><span class="mark" aria-hidden="true"></span></span><span class="name">Demetri A.</span></button></li>
+              <li><button type="button" class="tile" aria-pressed="false" aria-label="Eli M., behind on payments"><span class="face"><img src="img/demo/student-7.webp" alt="" width="240" height="240" loading="lazy"><span class="mark" aria-hidden="true"></span><span class="due" aria-hidden="true">Unpaid</span></span><span class="name">Eli M.</span></button></li>
+              <li><button type="button" class="tile" aria-pressed="true" aria-label="Miguel D."><span class="face"><img src="img/demo/student-2.webp" alt="" width="240" height="240" loading="lazy"><span class="mark" aria-hidden="true"></span></span><span class="name">Miguel D.</span></button></li>
+              <li><button type="button" class="tile" aria-pressed="true" aria-label="Robby K., behind on payments"><span class="face"><img src="img/demo/student-3.webp" alt="" width="240" height="240" loading="lazy"><span class="mark" aria-hidden="true"></span><span class="due" aria-hidden="true">Unpaid</span></span><span class="name">Robby K.</span></button></li>
+              <li><button type="button" class="tile" aria-pressed="true" aria-label="Sam L."><span class="face"><img src="img/demo/student-8.webp" alt="" width="240" height="240" loading="lazy"><span class="mark" aria-hidden="true"></span></span><span class="name">Sam L.</span></button></li>
+              <li><button type="button" class="tile" aria-pressed="true" aria-label="Tory N."><span class="face"><img src="img/demo/student-5.webp" alt="" width="240" height="240" loading="lazy"><span class="mark" aria-hidden="true"></span></span><span class="name">Tory N.</span></button></li>
+            </ul>
+            <div class="dj-foot">
+              <span><span class="due-dot" aria-hidden="true"></span> 2 students behind on payments</span>
+              <span>Tap a face to mark present</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section container">
+      <div class="split">
+        <div class="reveal">
+          <p class="eyebrow">About</p>
+          <h2>Hi, I'm Nikolay Kazmin.</h2>
+          <picture class="portrait">
+            <source srcset="img/nikolay-kazmin.webp" type="image/webp">
+            <img src="img/nikolay-kazmin.jpg" alt="Portrait of Nikolay Kazmin" width="640" height="640" loading="lazy" decoding="async">
+          </picture>
+        </div>
+        <div class="about-copy reveal">
+          <p>
+            I'm a product-minded engineer and technology leader based in Sofia. Karminel is my
+            own studio, where I design, build and run small products end to end: from the first
+            conversation with users to the last line of CSS.
+          </p>
+          <p>
+            Over the years I've worked across product management and engineering, and I teach
+            product management at Telerik Academy. I care about software that respects people's
+            time. It should be fast, obvious, and honest about what it does and doesn't do.
+          </p>
+          <p>
+            Dojoto came from watching senseis juggle paper lists and spreadsheets after training.
+            It's deliberately small: no student logins, no chat, no accounting. It just tracks
+            who came and who paid.
+          </p>
+          <div class="chips">
+            <span>Product management</span><span>Web engineering</span><span>Performance</span>
+            <span>AI-first product</span><span>Teaching</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section id="work" class="section container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Selected work</p>
+        <h2>Projects</h2>
+      </div>
+      <div class="grid">
+        <a class="card card-featured reveal" href="https://dojoto.net">
+          <span class="card-year">2026</span>
+          <h3>Dojoto</h3>
+          <p>Attendance and fees tracking for martial arts clubs. Designed, built and operated by Karminel.</p>
+          <span class="card-link">dojoto.net →</span>
+        </a>
+
+        <a class="card reveal" href="https://domestina.bg">
+          <span class="card-year">2014</span>
+          <h3>Domestina</h3>
+          <p>Online platform for booking professional home cleaning and domestic services in Bulgaria. CTO.</p>
+          <span class="card-link">domestina.bg →</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section container">
+      <div class="contact reveal">
+        <h2>Let's talk.</h2>
+        <p>Running a dojo? Start with <a href="https://dojoto.net" class="inline-link">Dojoto</a>.
+          For anything else, reach out on LinkedIn.</p>
+        <div class="hero-cta">
+          <a href="https://www.linkedin.com/in/nkazmin/" class="btn btn-primary" rel="me noopener">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Karminel · Sofia, Bulgaria</span>
+      <span>Makers of <a href="https://dojoto.net">Dojoto</a></span>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

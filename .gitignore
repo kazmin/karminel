@@ -1,0 +1,8 @@
+# IDE
+.idea/
+
+# Source originals: not used by the site, keep them out of the public repo
+karminel.png
+karminel4.png
+nikolay kazmin.jpg
+*:com.dropbox.attrs

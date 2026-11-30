@@ -21,18 +21,46 @@
   {
     "@context": "https://schema.org",
     "@type": "Organization",
+    "@id": "https://karminel.com/#organization",
     "name": "Karminel",
+    "legalName": "КАРМИНЕЛ ЕООД",
+    "alternateName": ["Karminel EOOD", "Karminel Ltd"],
     "url": "https://karminel.com/",
-    "founder": {
-      "@type": "Person",
-      "name": "Nikolay Kazmin",
-      "sameAs": ["https://www.linkedin.com/in/nkazmin/"]
+    "logo": "https://karminel.com/logo/karminel-mark-512.png",
+    "foundingDate": "2012-06-22",
+    "taxID": "202120534",
+    "identifier": {
+      "@type": "PropertyValue",
+      "propertyID": "ЕИК (UIC, Bulgarian Commercial Register)",
+      "value": "202120534"
     },
-    "address": { "@type": "PostalAddress", "addressLocality": "Sofia", "addressCountry": "BG" },
+    "isicV4": "6290",
+    "description": "Software development studio from Sofia, Bulgaria. Makers of Dojoto, attendance and fees tracking for martial arts clubs.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "р-н Възраждане, бл. 7, вх. Б, ап. 104",
+      "addressLocality": "София",
+      "postalCode": "1303",
+      "addressCountry": "BG"
+    },
+    "founder": { "@id": "https://karminel.com/#nikolay-kazmin" },
+    "sameAs": ["https://companybook.bg/companies/202120534"],
     "makesOffer": {
       "@type": "Offer",
-      "itemOffered": { "@type": "SoftwareApplication", "name": "Dojoto", "url": "https://dojoto.net", "applicationCategory": "BusinessApplication" }
+      "itemOffered": { "@type": "SoftwareApplication", "name": "Dojoto", "url": "https://dojoto.net", "applicationCategory": "BusinessApplication", "operatingSystem": "Web" }
     }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://karminel.com/#nikolay-kazmin",
+    "name": "Nikolay Kazmin",
+    "jobTitle": "Founder and manager",
+    "worksFor": { "@id": "https://karminel.com/#organization" },
+    "image": "https://karminel.com/img/nikolay-kazmin.jpg",
+    "sameAs": ["https://www.linkedin.com/in/nkazmin/"]
   }
   </script>
 </head>
@@ -200,7 +228,7 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <span>© <span id="year">2026</span> Karminel · Sofia, Bulgaria</span>
+      <span>© <span id="year">2026</span> КАРМИНЕЛ ЕООД (Karminel EOOD) · ЕИК <a href="https://companybook.bg/companies/202120534" rel="noopener">202120534</a> · Sofia, Bulgaria</span>
       <span>Makers of <a href="https://dojoto.net">Dojoto</a></span>
     </div>
   </footer>
